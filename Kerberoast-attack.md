@@ -1,0 +1,1 @@
+Jeg opretter share i DC med navnet canyouopenme. Man skal ikke forvente at en administrator benytter share drive på netværket, men det skær alligevel.
