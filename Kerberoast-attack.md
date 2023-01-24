@@ -1,1 +1,0 @@
-teksten kommer om lidt
