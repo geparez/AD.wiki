@@ -5,9 +5,9 @@ Der er en hypervisor type 1 – Proxmox, der kører på en gammel bærbar PC. De
 Oprettet AD med script [vulnad.ps1](https://github.com/WazeHell/vulnerable-AD) som opretter følgende:
 100 brugere
 3 slags grupper:
-high – Office Admin, IT Admins og Executives
-middle – Senior management, Project Management
-normal – marketing, sales og accounting
+* high – Office Admin, IT Admins og Executives
+* middle – Senior management, Project Management
+* normal – marketing, sales og accounting
 
 ![image](https://user-images.githubusercontent.com/83780118/214314539-06a35319-56f6-4690-aadd-61fbef7b3c0d.png)
 
