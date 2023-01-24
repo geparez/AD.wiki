@@ -1,5 +1,3 @@
-# The LAB
-
 ![image](https://user-images.githubusercontent.com/83780118/214312412-ee3939bb-9012-468c-b4cc-3ad9d92b0ba9.png)
 
 Der er en hypervisor type 1 – Proxmox, der kører på en gammel bærbar PC. Den har 2 DC installeret til ad.lab domænet. Og så er der en hypervisor type 2 – VMWare Workstation Pro der kører på bærbar PC med Windows 11. Der er installeret 2 workstation der er koblet til ad.lab domænet og Kali Linux som hacker station.
