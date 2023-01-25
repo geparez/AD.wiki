@@ -8,7 +8,7 @@ Efter et styk tid logger  administratoren på domænkontrolleren  (ha ha ha) og 
 Jeg får hashværdien af administratorens adgangskode.
 ![image](https://user-images.githubusercontent.com/83780118/214573057-cf59b45e-ed80-46b1-b90c-c8cca958873a.png)
 
-Jeg gemmer hashen i kerberoast.txt og benytter hashcat (fordi adminstratoren godt kan lige katte, man kan også benytte john) til at cracke adgangskoden - 123Qwerty!. Sjovt nok, dette kodeord findes ikke i rockyou.txt, så jeg skulle tilføje manuelt. Har ikke penge i budgetet til real brute force.
+Jeg gemmer hashen i kerberoast.txt (der er også loglfil lavet af Responder) og benytter hashcat (fordi adminstratoren godt kan lige katte, man kan også benytte john) til at cracke adgangskoden - 123Qwerty!. Sjovt nok, dette kodeord findes ikke i rockyou.txt, så jeg skulle tilføje manuelt. Har ikke penge i budgetet til real brute force.
 
 `hashcat -m 5600 kerberoast.txt /usr/share/wordlists/rockyou.txt`
 
