@@ -29,8 +29,10 @@ Der er mange grunde til at dette her kunne lykkedes. Nogen af dem er:
 * DC administratoren som person, skal have en almindelig brugerkonto til daglig arbejde (og billeder af katten)
 * Hvis man skal logge på DC, skal man kun gøre det fra Secure Admin Workstation (SAW) som slet ikke har internet forbindelse
 * Administrator skal benytte multifactor login
-* Netværkssikkerhedsovervågning (NSM) vil opfange og markere almindelig tekstgodkendelsesforsøg og WPAD
+* Netværkssikkerhedsovervågning (NSM) vil opfange og markere almindelig tekstgodkendelsesforsøg og WPAD. Hosts bør overvåges for trafik på LLMNR- og NBT-NS-porte (UDP 5355 og 137), hændelseslogfiler med hændelses-id'er 4697 og 7045 (relevant for relæangreb) og ændringer i registreringsdatabasen DWORD EnableMulticast under HKLM\Software\Policies\Microsoft\Windows NT\DNSClient.
+* hostbaserede sikkerhedsprodukter kan bruges til at blokere LLMNR-, NBT-NS- og mDNS-trafik
 * LLMNR og NBT-NS kan nemt udnyttes af Responder. Virksomhenden må overveje at deaktivere dem
+* SMB signing kan bruges til at forhindre NTLM-relæangreb ved digitalt at signere de overførte data
 
 
 
